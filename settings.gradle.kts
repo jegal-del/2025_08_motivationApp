@@ -1,0 +1,1 @@
+rootProject.name = "25.08.24_App"
